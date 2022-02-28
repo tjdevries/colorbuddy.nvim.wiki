@@ -3,8 +3,7 @@
 - [Gruvbuddy](https://github.com/tjdevries/gruvbuddy.nvim) (Made by me!)
 
 - [Haoren-Nordic](https://github.com/haorenW1025/config/blob/master/.config/nvim/lua/color.lua)
-
-![haoren](https://raw.githubusercontent.com/tjdevries/media.repo/master/colorbuddy.nvim/haoren_nord_scheme.png)
+  ![haoren](https://raw.githubusercontent.com/tjdevries/media.repo/master/colorbuddy.nvim/haoren_nord_scheme.png)
 
 - [Modus-Themes](https://github.com/ishan9299/modus-theme-vim)
 
@@ -17,5 +16,7 @@
 - [Nightbuddy](https://github.com/DilanGMB/nightbuddy)
 
 - [Henna.nvim](https://github.com/nyxkrage/henna.nvim)
+  ![screenshot of henna.nvim](https://raw.githubusercontent.com/nyxkrage/henna.nvim/main/media/henna.nvim.png)
 
-![screenshot of henna.nvim](https://raw.githubusercontent.com/nyxkrage/henna.nvim/main/media/henna.nvim.png)
+- [cobalt2.nvim](https://github.com/lalitmee/cobalt2.nvim)
+  ![screenshot of henna.nvim](https://github.com/lalitmee/cobalt2.nvim/blob/master/media/show.png?raw=true)
