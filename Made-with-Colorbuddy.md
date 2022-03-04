@@ -20,3 +20,6 @@
 
 - [cobalt2.nvim](https://github.com/lalitmee/cobalt2.nvim)
   ![screenshot of henna.nvim](https://github.com/lalitmee/cobalt2.nvim/blob/master/media/show.png?raw=true)
+
+- [Snazzybuddy](https://github.com/bbenzikry/snazzybuddy.nvim)
+  ![screenshot of Snazzybuddy](https://user-images.githubusercontent.com/1993348/113155528-c7599b00-9241-11eb-9cae-dc71b3e090e4.png)
