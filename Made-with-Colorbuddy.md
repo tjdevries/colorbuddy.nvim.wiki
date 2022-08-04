@@ -23,3 +23,6 @@
 
 - [Snazzybuddy](https://github.com/bbenzikry/snazzybuddy.nvim)
   ![screenshot of Snazzybuddy](https://user-images.githubusercontent.com/1993348/113155528-c7599b00-9241-11eb-9cae-dc71b3e090e4.png)
+
+- [Cactusbuddy](https://github.com/redbug312/cactusbuddy)
+  ![screenshot of Cactusbuddy](https://github.com/redbug312/cactusbuddy/blob/doc-readme/media/cactusbuddy-rust.png)
