@@ -26,3 +26,6 @@
 
 - [Cactusbuddy](https://github.com/redbug312/cactusbuddy)
   ![screenshot of Cactusbuddy](https://github.com/redbug312/cactusbuddy/blob/master/media/cactusbuddy-rust.png)
+
+- [Neosolarized.nvim](https://github.com/svrana/neosolarized.nvim)
+  ![screenshot of neosolarized.nvim](https://github.com/svrana/neosolarized.nvim/blob/assets/assets/screenshot1.png)
