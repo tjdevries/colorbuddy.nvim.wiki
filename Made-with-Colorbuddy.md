@@ -29,3 +29,7 @@
 
 - [Neosolarized.nvim](https://github.com/svrana/neosolarized.nvim)
   ![screenshot of neosolarized.nvim](https://github.com/svrana/neosolarized.nvim/blob/assets/assets/screenshot1.png)
+
+- [Sitrusbuddy.nvim](https://github.com/wesleimp/sitrusbuddy.nvim)
+
+  ![screenshot of sitrusbuddy.nvim](https://github.com/wesleimp/sitrusbuddy.nvim/blob/main/media/lua.png?raw=true)
