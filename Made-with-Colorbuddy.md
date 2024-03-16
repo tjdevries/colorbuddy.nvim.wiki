@@ -19,7 +19,8 @@
   ![screenshot of henna.nvim](https://raw.githubusercontent.com/nyxkrage/henna.nvim/main/media/henna.nvim.png)
 
 - [cobalt2.nvim](https://github.com/lalitmee/cobalt2.nvim)
-  ![screenshot of henna.nvim](https://github.com/lalitmee/cobalt2.nvim/blob/master/media/show.png?raw=true)
+  ![screenshot of cobalt2.nvim](https://user-images.githubusercontent.com/10762218/197936892-5b8179d2-567d-4e94-981f-7c0a8b0108c0.png)
+  Find more screenshots [here](https://github.com/lalitmee/cobalt2.nvim/wiki/Screenshots)
 
 - [Snazzybuddy](https://github.com/bbenzikry/snazzybuddy.nvim)
   ![screenshot of Snazzybuddy](https://user-images.githubusercontent.com/1993348/113155528-c7599b00-9241-11eb-9cae-dc71b3e090e4.png)
